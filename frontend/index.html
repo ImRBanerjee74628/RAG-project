@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Document Q&A (RAG)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Left Panel: PDF Upload -->
+    <aside class="sidebar">
+      <h2>📄 DocuMind RAG</h2>
+      <p class="subtitle">Upload the PDF and ask questions according to it.</p>
+
+      <div class="upload-box">
+        <input type="file" id="pdfInput" accept=".pdf" />
+        <button id="uploadBtn">Upload & Index PDF</button>
+      </div>
+
+      <div id="uploadStatus" class="status-msg"></div>
+
+      <div class="info-card">
+        <h3>How to use?</h3>
+        <ol>
+          <li>select any pdf and upload.</li>
+          <li>Wait for Indexing complete .</li>
+          <li>Ask Questions in Right side chat box .</li>
+        </ol>
+      </div>
+    </aside>
+
+    <!-- Right Panel: Chat Interface -->
+    <main class="chat-section">
+      <div id="chatBox" class="chat-box">
+        <div class="message bot">
+          <p>Hello! Upload PDF in Left side , after that i will give you the answers with its page citations.</p>
+        </div>
+      </div>
+
+      <form id="chatForm" class="chat-input-area">
+        <input
+          type="text"
+          id="questionInput"
+          placeholder="Give answers accoring to the given PDF..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" id="askBtn">Ask</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
