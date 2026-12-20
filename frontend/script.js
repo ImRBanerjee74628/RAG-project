@@ -1,5 +1,5 @@
 // Local testing ke liye localhost URL (Day 6 mein ise Render URL se replace karenge)
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://rag-project-m3s1.onrender.com";
 
 const pdfInput = document.getElementById("pdfInput");
 const uploadBtn = document.getElementById("uploadBtn");
